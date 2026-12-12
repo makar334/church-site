@@ -1,0 +1,4 @@
+# Служебные файлы
+.DS_Store
+Thumbs.db
+*.log
