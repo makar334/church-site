@@ -849,6 +849,35 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .news-card p { font-size: 14.5px; color: var(--muted); margin-bottom: 16px; }
 .news-more { margin-top: auto; font-size: 14px; font-weight: 700; color: var(--burgundy); }
 
+/* ---------- Виджет новомучеников ---------- */
+.kicker--center { display: block; text-align: center; margin-bottom: 18px; }
+
+.martyrs-widget { display: block; }
+
+/* Виджет приходит со своими стилями — переопределяем их под шрифты сайта */
+.martyrs-widget .pstgu-widget--title {
+  font-family: var(--serif);
+  font-size: clamp(24px, 3vw, 30px);
+  color: var(--burgundy-dark);
+  margin-bottom: 14px;
+}
+.martyrs-widget .pstgu-widget--widget-card {
+  max-width: 420px;
+  font-family: var(--sans);
+  border-color: var(--line);
+  box-shadow: var(--shadow-sm);
+}
+.martyrs-widget .pstgu-widget--card-title {
+  font-family: var(--serif);
+  font-size: 18px;
+  color: var(--burgundy-dark);
+}
+.martyrs-widget .pstgu-widget--card-subtitle { color: var(--muted); }
+.martyrs-widget .pstgu-widget--card-text { color: #4a423d; }
+.martyrs-widget .pstgu-widget--card-button { background: var(--burgundy); }
+.martyrs-widget .pstgu-widget--card-button:hover { background: var(--burgundy-light); }
+.martyrs-widget .pstgu-widget--footer { color: var(--muted); font-size: 12.5px; }
+
 /* ---------- Контакты ---------- */
 .contacts-grid {
   display: grid;
