@@ -65,28 +65,48 @@
       </div>
 
       <div class="container hero-inner">
-        <div class="hero-text">
-          <p class="kicker kicker--light">Русская Православная Церковь · Подольская епархия</p>
-          <h1 id="hero-title">Храм великомученика<br>Георгия Победоносца</h1>
-          <p class="hero-lead">
-            Приход в Южном Домодедово открыт каждому: приходите на богослужения,
-            приводите детей в воскресную школу и задавайте вопросы о вере.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn--gold" href="#schedule">Расписание богослужений</a>
-            <a class="btn btn--ghost" href="#contacts">Как добраться</a>
+        <div class="hero-col">
+          <div class="hero-text">
+            <p class="kicker kicker--light">Русская Православная Церковь · Подольская епархия</p>
+            <h1 id="hero-title">Храм великомученика<br>Георгия Победоносца</h1>
+            <p class="hero-lead">
+              Приход в Южном Домодедово открыт каждому: приходите на богослужения,
+              приводите детей в воскресную школу и задавайте вопросы о вере.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn--gold" href="#schedule">Расписание богослужений</a>
+              <a class="btn btn--ghost" href="#contacts">Как добраться</a>
+            </div>
           </div>
+
+          <aside class="next-card" aria-live="polite">
+            <span class="kicker">Ближайшее богослужение</span>
+            <div class="next-service" id="next-service">
+              <span class="next-time">—</span>
+              <div><strong>Загрузка…</strong></div>
+            </div>
+            <div class="next-meta" id="next-meta"></div>
+            <a class="next-link" href="#schedule">Всё расписание →</a>
+          </aside>
         </div>
 
-        <aside class="next-card" aria-live="polite">
-          <span class="kicker">Ближайшее богослужение</span>
-          <div class="next-service" id="next-service">
-            <span class="next-time">—</span>
-            <div><strong>Загрузка…</strong></div>
-          </div>
-          <div class="next-meta" id="next-meta"></div>
-          <a class="next-link" href="#schedule">Всё расписание →</a>
-        </aside>
+        <div class="hero-gallery" aria-label="Фотографии храма">
+          <figure class="hg-item hg-item--main">
+            <img src="images/hero/hero-1.jpg" width="1200" height="800"
+                 alt="Храм вмч. Георгия Победоносца в микрорайоне Южный, Домодедово"
+                 fetchpriority="high" decoding="async">
+          </figure>
+          <figure class="hg-item">
+            <img src="images/hero/hero-2.jpg" width="800" height="600"
+                 alt="Храм вмч. Георгия Победоносца — вид с другой стороны"
+                 loading="lazy" decoding="async">
+          </figure>
+          <figure class="hg-item">
+            <img src="images/hero/hero-3.jpg" width="800" height="600"
+                 alt="Цветы и икона в храме"
+                 loading="lazy" decoding="async">
+          </figure>
+        </div>
       </div>
     </section>
 
