@@ -624,6 +624,10 @@ button, input, select, textarea { font: inherit; color: inherit; }
   grid-template-columns: repeat(3, 1fr);
   gap: 22px;
 }
+.clergy-grid--single {
+  grid-template-columns: 1fr;
+  max-width: 440px;
+}
 .clergy {
   background: #fff;
   border: 1px solid var(--line);
@@ -652,7 +656,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 /* ---------- Приходская жизнь ---------- */
 .cards-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
 .feature {
